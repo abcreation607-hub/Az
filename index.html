@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Infinite Open World</title><style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;font-family:Arial;background:#000}canvas{display:block}
+#ui{position:fixed;inset:0;color:white;pointer-events:none;padding:14px;text-shadow:0 2px 4px #000}
+#top{display:flex;justify-content:space-between;font-weight:bold}#hint{position:absolute;bottom:14px;left:14px;background:#0008;padding:10px;border-radius:8px}
+#chat{position:absolute;right:14px;bottom:14px;width:300px;pointer-events:auto}#msgs{height:130px;overflow:auto;background:#0009;padding:8px;border-radius:8px;margin-bottom:6px;font-size:13px}input{width:100%;padding:10px;border:0;border-radius:8px}
+</style></head><body><div id="ui"><div id="top"><b>INFINITE OPEN WORLD</b><span id="status">Connecting...</span></div><div id="hint">WASD move · Mouse look · Click build · Shift sprint · Scroll zoom</div><div id="chat"><div id="msgs"></div><input id="input" placeholder="Public chat..."></div></div><script type="module" src="/world.js"></script></body></html>

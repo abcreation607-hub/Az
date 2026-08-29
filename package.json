@@ -1,0 +1,7 @@
+{
+  "name":"open-world-multiplayer",
+  "private":true,
+  "type":"module",
+  "scripts":{"dev":"bun --hot server.ts","start":"bun server.ts"},
+  "dependencies":{"@libsql/client":"^0.15.0"}
+}
